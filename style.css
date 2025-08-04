@@ -1,0 +1,18 @@
+body {
+    background-color: #f7f7f7;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #535353;
+}
+
+canvas {
+    border-bottom: 2px solid #535353;
+}
